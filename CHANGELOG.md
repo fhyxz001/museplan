@@ -2,7 +2,7 @@
 
 ## 2026-12-25
 
-- 南+ gofile 归档改按帖子分文件夹：主人定日期/帖子标题、保留 gofile 内部子目录。巡查侧改用 upload_nanplus_gofile.py 把标题与子目录编码进上传文件名，工具箱 v1.1.2（forum v1.13.2）解码归档到 archive/nanplus_gofile/<日期>/<tid>_<标题>/<子目录>/；旧平铺格式仍兼容。NAS 需更新工具箱到 v1.1.2 后新格式才按新目录落位，未更新前新文件会落旧 <tid>/ 目录且文件名带编码。已归档旧文件不自动重排。
+- 南+ gofile 归档改按帖子分文件夹：主人定日期/帖子标题、保留 gofile 内部子目录。巡查侧改用 upload_nanplus_gofile.py 把标题与子目录编码进上传文件名，工具箱 v1.4.6（forum v1.14.0，基于远端最新 v1.4.5 重做；此前 gofile 归档只在本地旧代码、远端没有）解码归档到 archive/nanplus_gofile/<日期>/<tid>_<标题>/<子目录>/；旧平铺格式仍兼容。NAS 需更新工具箱到 v1.4.6 后新格式才按新目录落位，未更新前新文件会落旧 <tid>/ 目录且文件名带编码。已归档旧文件不自动重排。
 
 - NGA 与小黑盒巡查停用：主人 2026-12-25 13:54 下令停止巡查 NGA 和小黑盒，任务 forum-emotion-hot-posts 与 xiaoheihe-emotion-hot-posts 停用不删，恢复等主人指令。现行巡查剩南+、Instagram、B站 switch移植、奈亚转存四源。
 
